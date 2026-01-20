@@ -1,0 +1,101 @@
+{% extends 'main/base.html' %}
+{% load static %}
+
+{% block title %}Contact{% endblock %}
+
+{% block body %}
+
+<!-- ===== CONTACT HERO ===== -->
+<section class="contact-hero py-5" style="background-color:#1e293b; color:#fff;">
+    <div class="container text-center">
+        <h1 class="display-5 fw-bold mb-3">Contact Me</h1>
+        <p class="lead">Let’s work together or just say hello 👋</p>
+    </div>
+</section>
+
+<!-- ===== CONTACT SECTION ===== -->
+<section class="contact-section py-5" style="background-color:#0f172a; color:#fff;">
+    <div class="container">
+
+        <div class="row g-5 align-items-stretch">
+
+            <!-- CONTACT INFO -->
+            <div class="col-lg-5">
+                <div class="contact-info h-100">
+                    <h3 class="mb-4">Get in Touch</h3>
+
+                    <div class="info-item mb-4">
+                        <h6>Email</h6>
+                        <p>
+                            <a href="mailto:vivekmahakal770022@gmail.com">
+                                vivekmahakal770022@gmail.com
+                            </a><br>
+                            <a href="mailto:vivekyadavak84@gmail.com">
+                                vivekyadavak84@gmail.com
+                            </a>
+                        </p>
+                    </div>
+
+                    <div class="info-item mb-4">
+                        <h6>Phone</h6>
+                        <p>
+                            <a href="tel:08412070798">
+                                +91 84120 70798
+                            </a>
+                        </p>
+                    </div>
+
+                    <div class="info-item">
+                        <h6>Location</h6>
+                        <p>India</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CONTACT FORM -->
+            <div class="col-lg-7">
+                <div class="contact-form h-100">
+                    <h3 class="mb-4">Send a Message</h3>
+
+                    <form method="post">
+                        {% csrf_token %}
+                        <div class="row g-3">
+
+                            <div class="col-md-6">
+                                <input type="text" class="form-control"
+                                    placeholder="Your Name" required>
+                            </div>
+
+                            <div class="col-md-6">
+                                <input type="email" class="form-control"
+                                    placeholder="Your Email" required>
+                            </div>
+
+                            <div class="col-12">
+                                <input type="text" class="form-control"
+                                    placeholder="Subject">
+                            </div>
+
+                            <div class="col-12">
+                                <textarea class="form-control" rows="5"
+                                    placeholder="Your Message"></textarea>
+                            </div>
+
+                            <div class="col-12">
+                                <button type="submit" class="btn btn-primary px-4">
+                                    Send Message
+                                </button>
+                            </div>
+
+                        </div>
+                    </form>
+
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+{% endblock %}

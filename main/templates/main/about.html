@@ -1,0 +1,90 @@
+{% extends "main/base.html" %}
+{% load static %}
+
+{% block title %}About Me{% endblock %}
+
+{% block body %}
+
+<!-- ===== ABOUT HERO ===== -->
+<section class="about-hero">
+    <div class="container text-center">
+        <h1>About Me</h1>
+        <p class="subtitle">Frontend & Backend Developer | Python Django | FastAPI | SQL</p>
+    </div>
+</section>
+
+<!-- ===== ABOUT BIO ===== -->
+<section class="about-bio" id="about" style="background-color: #1e293b; padding: 60px 0;">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-6">
+                <img src="{% static 'main/img/profile.jpg' %}" alt="Vivek Yadav" class="img-fluid rounded" style="width:100%; height:400px; object-fit:contain">
+            </div>
+            <div class="col-lg-6">
+                <h2>Hello, I'm Vivek Yadav</h2>
+                <p>I have 1 year of experience working at <strong>Smartek Media Solutions</strong> as a Frontend Developer.  
+                I have strong understanding of HTML, CSS, JavaScript, Bootstrap, Python Django, FastAPI, SQL, MySQL, Git & GitHub.  
+                I create modern, responsive, and user-friendly web applications.</p>
+                <a href="#contact" class="btn btn-primary">Contact Me</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- ===== SKILLS SECTION ===== -->
+<section class="about-skills">
+    <div class="container">
+        <h2 class="section-title text-center mb-5">My Skills</h2>
+        <div class="skills-container">
+            <div class="skill">
+                <h5>HTML / CSS / Bootstrap</h5>
+                <div class="skill-bar">
+                    <div class="skill-progress" style="width: 95%;"></div>
+                </div>
+            </div>
+            <div class="skill">
+                <h5>JavaScript</h5>
+                <div class="skill-bar">
+                    <div class="skill-progress" style="width: 85%;"></div>
+                </div>
+            </div>
+            <div class="skill">
+                <h5>Python / Django / FastAPI</h5>
+                <div class="skill-bar">
+                    <div class="skill-progress" style="width: 90%;"></div>
+                </div>
+            </div>
+            <div class="skill">
+                <h5>SQL / MySQL</h5>
+                <div class="skill-bar">
+                    <div class="skill-progress" style="width: 85%;"></div>
+                </div>
+            </div>
+            <div class="skill">
+                <h5>Git & GitHub</h5>
+                <div class="skill-bar">
+                    <div class="skill-progress" style="width: 90%;"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== EXPERIENCE TIMELINE ===== -->
+<section class="about-experience">
+    <div class="container">
+        <h2 class="section-title text-center mb-5">Experience Timeline</h2>
+        <div class="timeline">
+            <div class="timeline-item">
+                <span class="timeline-year">2025 - Present</span>
+                <h5>Frontend Developer | Smartek Media Solutions</h5>
+                <p>Worked on responsive web design using HTML, CSS, JavaScript, and Bootstrap.  
+                Developed full-stack applications with Python Django and FastAPI. Collaborated with team using Git & GitHub.</p>
+            </div>
+            <!-- Add more timeline items if needed -->
+        </div>
+    </div>
+</section>
+
+{% endblock %}

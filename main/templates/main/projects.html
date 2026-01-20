@@ -1,0 +1,133 @@
+{% extends 'main/base.html' %}
+{% load static %}
+
+{% block title %}Projects{% endblock %}
+
+{% block body %}
+
+<!-- ===== PROJECTS HERO ===== -->
+<section class="projects-hero py-5" style="background-color:#1e293b; color:#fff;">
+    <div class="container text-center">
+        <h1 class="display-4 fw-bold mb-3">My Projects</h1>
+        <p class="lead">Some of the work I’ve built using Python, Django & Frontend technologies</p>
+    </div>
+</section>
+
+<!-- ===== PROJECTS SECTION ===== -->
+<section class="projects-section py-5" style="background-color:#0f172a; color:#fff;">
+    <div class="container">
+
+        <!-- Completed Projects -->
+        <div class="row mb-4">
+            <div class="col text-center">
+                <h2 class="section-title mb-2">Completed Projects</h2>
+                <p class="text-muted" style="color:#bbb;">
+                    Real-world projects built with clean UI and scalable backend.
+                </p>
+            </div>
+        </div>
+
+        <div class="row g-4 mb-5">
+
+            <!-- Project Card -->
+            <div class="col-lg-4 col-md-6">
+                <div class="project-card">
+                    <div class="project-body">
+                        <h5>Portfolio Website</h5>
+                        <p>
+                            Personal portfolio website built using Django, Bootstrap,
+                            HTML & CSS with responsive design.
+                        </p>
+                        <span class="tech">Python • Django • HTML • CSS • Bootstrap</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="project-card">
+                    <div class="project-body">
+                        <h5>E-commerce Application</h5>
+                        <p>
+                            Full-stack e-commerce app with authentication, cart,
+                            admin panel and database integration.
+                        </p>
+                        <span class="tech">Python • Django • SQL • Bootstrap</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="project-card">
+                    <div class="project-body">
+                        <h5>Blog Platform</h5>
+                        <p>
+                            Dynamic blog platform with admin dashboard,
+                            CRUD operations and authentication.
+                        </p>
+                        <span class="tech">Python • Django • HTML • CSS • JS</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Upcoming Projects -->
+        <div class="row mb-4">
+            <div class="col text-center">
+                <h2 class="section-title mb-2">Upcoming Projects</h2>
+                <p class="text-muted" style="color:#bbb;">
+                    Projects currently under development.
+                </p>
+            </div>
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-lg-4 col-md-6">
+                <div class="project-card upcoming">
+                    <div class="badge-coming">Coming Soon</div>
+                    <div class="project-body">
+                        <h5>Advanced E-commerce Website</h5>
+                        <p>
+                            Large-scale e-commerce website with payment gateway,
+                            order management and dashboard.
+                        </p>
+                        <span class="tech">Python • Django • SQL • Bootstrap</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="project-card upcoming">
+                    <div class="badge-coming">Coming Soon</div>
+                    <div class="project-body">
+                        <h5>Social Media Platform</h5>
+                        <p>
+                            Social media app with user profiles,
+                            messaging and notifications.
+                        </p>
+                        <span class="tech">Django • FastAPI • JavaScript</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="project-card upcoming">
+                    <div class="badge-coming">Coming Soon</div>
+                    <div class="project-body">
+                        <h5>Task Management System</h5>
+                        <p>
+                            Productivity app with task tracking,
+                            deadlines and collaboration features.
+                        </p>
+                        <span class="tech">Python • Django • MySQL</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+{% endblock %}

@@ -1,0 +1,110 @@
+{% extends 'main/base.html' %}
+{% load static %}
+
+{% block title %}Skills{% endblock %}
+
+{% block body %}
+
+<!-- ===== HERO SECTION ===== -->
+<section class="skills-hero py-5" style="background-color:#1e293b; color: #fff;">
+    <div class="container text-center">
+        <h1 class="display-4 fw-bold mb-3">My Skills</h1>
+        <p class="lead">Frontend, Backend & Tools expertise for modern web development</p>
+    </div>
+</section>
+
+<!-- ===== SKILLS PROGRESS SECTION ===== -->
+<section class="skills-section py-5" style="background-color: #0f172a; color: #fff;">
+    <div class="container">
+
+        <div class="row mb-5">
+            <div class="col text-center">
+                <h2 class="section-title mb-2">My Skill Levels</h2>
+                <p class="text-muted" style="color: #bbb;">I continuously improve my skills to build clean and responsive web applications.</p>
+            </div>
+        </div>
+
+        <div class="row g-5">
+
+            <!-- FRONTEND SKILLS -->
+            <div class="col-lg-6 col-md-12">
+                <h5 class="mb-4 text-uppercase text-warning">Frontend Development</h5>
+
+                <div class="mb-4 skill-bar-container">
+                    <span class="fw-semibold d-block mb-1">HTML / CSS / Bootstrap</span>
+                    <div class="progress rounded-pill bg-dark">
+                        <div class="progress-bar bg-success" role="progressbar" style="width: 95%;">95%</div>
+                    </div>
+                </div>
+
+                <div class="mb-4 skill-bar-container">
+                    <span class="fw-semibold d-block mb-1">JavaScript</span>
+                    <div class="progress rounded-pill bg-dark">
+                        <div class="progress-bar bg-info" role="progressbar" style="width: 85%;">85%</div>
+                    </div>
+                </div>
+
+                <div class="mb-4 skill-bar-container">
+                    <span class="fw-semibold d-block mb-1">Bootstrap</span>
+                    <div class="progress rounded-pill bg-dark">
+                        <div class="progress-bar bg-warning" role="progressbar" style="width: 90%;">90%</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- BACKEND SKILLS -->
+            <div class="col-lg-6 col-md-12">
+                <h5 class="mb-4 text-uppercase text-danger">Backend Development</h5>
+
+                <div class="mb-4 skill-bar-container">
+                    <span class="fw-semibold d-block mb-1">Python / Django / FastAPI</span>
+                    <div class="progress rounded-pill bg-dark">
+                        <div class="progress-bar bg-danger" role="progressbar" style="width: 90%;">90%</div>
+                    </div>
+                </div>
+
+                <div class="mb-4 skill-bar-container">
+                    <span class="fw-semibold d-block mb-1">SQL / MySQL</span>
+                    <div class="progress rounded-pill bg-dark">
+                        <div class="progress-bar bg-primary" role="progressbar" style="width: 85%;">85%</div>
+                    </div>
+                </div>
+
+                <div class="mb-4 skill-bar-container">
+                    <span class="fw-semibold d-block mb-1">API Integration</span>
+                    <div class="progress rounded-pill bg-dark">
+                        <div class="progress-bar bg-secondary" role="progressbar" style="width: 80%;">80%</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- TOOLS / VERSION CONTROL -->
+        <div class="row mt-5">
+            <div class="col text-center mb-4">
+                <h5 class="mb-4 text-uppercase text-info">Tools & Version Control</h5>
+            </div>
+        </div>
+
+        <div class="row justify-content-center g-4">
+            <div class="col-6 col-sm-4 col-md-2 text-center">
+                <div class="tool-card p-3 border rounded shadow-sm bg-dark text-white">Git</div>
+            </div>
+            <div class="col-6 col-sm-4 col-md-2 text-center">
+                <div class="tool-card p-3 border rounded shadow-sm bg-dark text-white">GitHub</div>
+            </div>
+            <div class="col-6 col-sm-4 col-md-2 text-center">
+                <div class="tool-card p-3 border rounded shadow-sm bg-dark text-white">VS Code</div>
+            </div>
+            <div class="col-6 col-sm-4 col-md-2 text-center">
+                <div class="tool-card p-3 border rounded shadow-sm bg-dark text-white">Postman</div>
+            </div>
+            <div class="col-6 col-sm-4 col-md-2 text-center">
+                <div class="tool-card p-3 border rounded shadow-sm bg-dark text-white">Figma</div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+{% endblock %}

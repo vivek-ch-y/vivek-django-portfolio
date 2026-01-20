@@ -1,0 +1,218 @@
+{% extends 'main/base.html' %}
+{% load static %}
+{% block title %}Home{% endblock %}
+
+{% block body %}
+<section class="hero-section">
+    <div class="container">
+        <div class="row align-items-center">
+
+            <!-- LEFT CONTENT -->
+            <div class="col-lg-6 text-center text-lg-start">
+                <h1 class="hero-title">
+                    Hi, I'm <span>Vivek</span><br>
+                    Python & Django Developer
+                </h1>
+
+                <p class="hero-subtitle">
+                    I build clean, scalable and responsive web applications using
+                    Python, Django, HTML, CSS and modern frontend tools.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="/projects/" class="btn hero-btn-primary">
+                        View Projects
+                    </a>
+                    <a href="/contact/" class="btn hero-btn-secondary">
+                        Contact Me
+                    </a>
+                </div>
+            </div>
+
+            <!-- RIGHT CONTENT -->
+            <div class="col-lg-6 text-center mt-4 mt-lg-0">
+                <div class="hero-box">
+                    <h3>Tech Stack</h3>
+                    <p>Python • Django • HTML • CSS • Bootstrap • JavaScript</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section class="about-section">
+    <div class="container">
+        <div class="row align-items-center">
+
+            <!-- LEFT CONTENT -->
+            <div class="col-lg-6 mb-4 mb-lg-0">
+                <h2 class="section-title">About Me</h2>
+
+                <p class="about-text">
+                    I am a passionate and detail-oriented <strong>Frontend Developer</strong> with
+                    <strong>1 year of professional experience</strong> at
+                    <strong>Smartek Media Solutions</strong>.
+                    During my experience, I worked on building responsive, user-friendly
+                    and visually appealing websites.
+                </p>
+
+                <p class="about-text">
+                    My primary frontend skills include <strong>HTML, CSS, JavaScript</strong> and
+                    <strong>Bootstrap</strong>. Along with frontend development, I have a strong
+                    understanding of backend technologies such as
+                    <strong>Python, Django, FastAPI</strong> and databases like
+                    <strong>SQL and MySQL</strong>.
+                </p>
+
+                <p class="about-text">
+                    I am also comfortable working with <strong>Git and GitHub</strong> for version
+                    control and collaboration. I enjoy learning new technologies and
+                    building scalable, clean and efficient web applications.
+                </p>
+            </div>
+
+            <!-- RIGHT CONTENT (SKILLS BOXES) -->
+            <div class="col-lg-6">
+                <div class="skills-grid">
+                    <div class="skill-card">HTML</div>
+                    <div class="skill-card">CSS</div>
+                    <div class="skill-card">JavaScript</div>
+                    <div class="skill-card">Bootstrap</div>
+                    <div class="skill-card">Python</div>
+                    <div class="skill-card">Django</div>
+                    <div class="skill-card">FastAPI</div>
+                    <div class="skill-card">SQL</div>
+                    <div class="skill-card">MySQL</div>
+                    <div class="skill-card">Git & GitHub</div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section class="projects-section">
+    <div class="container">
+        <h2 class="section-title text-center mb-5">My Projects</h2>
+        <div class="row g-4">
+
+            <!-- Completed Project 1 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="project-card modern">
+                    <div class="project-content">
+                        <h5>Portfolio Website</h5>
+                        <p>Responsive personal portfolio built with Django, Bootstrap, HTML & CSS.</p>
+                        <div class="project-footer">
+                            <span class="tech-stack">Python • Django • HTML • CSS • Bootstrap</span>
+                            <a href="/projects/" class="btn project-btn">View Project</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Completed Project 2 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="project-card modern">
+                    <div class="project-content">
+                        <h5>E-commerce App</h5>
+                        <p>Full-stack e-commerce application with login, cart & payment integration.</p>
+                        <div class="project-footer">
+                            <span class="tech-stack">Python • Django • SQL • Bootstrap</span>
+                            <a href="/projects/" class="btn project-btn">View Project</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Completed Project 3 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="project-card modern">
+                    <div class="project-content">
+                        <h5>Blog Platform</h5>
+                        <p>Dynamic blogging platform with admin panel and authentication features.</p>
+                        <div class="project-footer">
+                            <span class="tech-stack">Python • Django • HTML • CSS • JS</span>
+                            <a href="/projects/" class="btn project-btn">View Project</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Upcoming Project 1 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="project-card modern upcoming">
+                    <div class="overlay">Coming Soon</div>
+                    <div class="project-content">
+                        <h5>E-commerce Website</h5>
+                        <p>Upcoming full-featured e-commerce website with payment gateway integration.</p>
+                        <div class="project-footer">
+                            <span class="tech-stack">Python • Django • SQL • Bootstrap</span>
+                            <a class="btn project-btn disabled" href="#">Coming Soon</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Upcoming Project 2 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="project-card modern upcoming">
+                    <div class="overlay">Coming Soon</div>
+                    <div class="project-content">
+                        <h5>Social Media App</h5>
+                        <p>Upcoming social media platform with user profiles, messaging & notifications.</p>
+                        <div class="project-footer">
+                            <span class="tech-stack">Python • Django • JS • FastAPI</span>
+                            <a class="btn project-btn disabled" href="#">Coming Soon</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Upcoming Project 3 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="project-card modern upcoming">
+                    <div class="overlay">Coming Soon</div>
+                    <div class="project-content">
+                        <h5>Task Manager App</h5>
+                        <p>Upcoming project management tool with tasks, deadlines, and collaboration.</p>
+                        <div class="project-footer">
+                            <span class="tech-stack">Python • Django • SQL • Bootstrap</span>
+                            <a class="btn project-btn disabled" href="#">Coming Soon</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section class="contact-section">
+    <div class="container">
+        <h2 class="section-title text-center mb-5">Get In Touch</h2>
+        <div class="row justify-content-center">
+            <div class="col-lg-7">
+                <form action="#" method="POST" class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Write your message" required></textarea>
+                    </div>
+                    <div class="form-group text-center">
+                        <button type="submit" class="btn contact-btn">Send Message</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+{% endblock %}
